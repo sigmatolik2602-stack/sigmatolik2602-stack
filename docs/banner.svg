@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
+<title id="title">MrVibeCode — мастерская игр и графических экспериментов</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#17182b"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+<pattern id="p" patternUnits="userSpaceOnUse" width="28" height="28"><path d="M28 0H0V28" fill="none" stroke="#68718e" stroke-opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="278" rx="28" fill="url(#bg)" stroke="#333c51" stroke-width="2"/>
+<rect x="625" y="24" width="346" height="232" rx="17" fill="url(#p)"/>
+<path d="M658 207L813 119L944 181M658 232L813 144L944 206M658 182L813 94L944 156" stroke="#566480" fill="none" stroke-width="2"/>
+<path d="M698 153l117-65 110 58-116 68z" fill="#252f55" stroke="#a3a3ff" stroke-width="2"/>
+<path d="M698 127l117-65 110 58-116 68z" fill="#294269" stroke="#9eaeff" stroke-width="2"/>
+<path d="M698 100l117-65 110 58-116 68z" fill="#386a6b" stroke="#83f0ca" stroke-width="2"/>
+<circle cx="815" cy="97" r="7" fill="#b6ffe1"/>
+<path d="M50 69h18" stroke="#83f0ca" stroke-width="3"/>
+<text x="79" y="74" fill="#b6ffe1" font-size="16" font-family="monospace" letter-spacing="3">INDIE GAME LAB</text>
+<text x="48" y="154" fill="#f4f2ff" font-size="69" font-family="system-ui,sans-serif" font-weight="800">MrVibeCode</text>
+<text x="52" y="201" fill="#b5bed7" font-size="21" font-family="monospace">RUST / WGPU / GAME REMASTERS</text>
+</svg>

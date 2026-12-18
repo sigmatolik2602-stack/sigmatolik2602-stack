@@ -1,16 +1,15 @@
-## Hi there 👋
+![MrVibeCode · Indie Game Lab](docs/banner.svg)
 
-<!--
-**sigmatolik2602-stack/sigmatolik2602-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю игры, ремастеры и графические эксперименты. Прототипирую идеи с ИИ через вайб-кодинг, а довожу их до сборок, которые можно запустить и проверить.
 
-Here are some ideas to get you started:
+**Мой стек:** `Rust` · `WGPU` · `WGSL` · `Android ARM64` · `WebAssembly`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**YouTube · @MrVibeCod**](https://www.youtube.com/@MrVibeCod)
+
+## Проекты
+
+| Проект | Что в нём интересного | Статус |
+| :-- | :-- | :-- |
+| **[Submem Surf Remastered](https://github.com/sigmatolik2602-stack/SubmemSurf-Remastered)** | Ремастер мемного раннера: погоня, стилизованные поезда и новый рендер на Rust + WGPU. | Тестовая сборка Android |
+| **[Parallaxcraft](https://github.com/sigmatolik2602-stack/Parallaxcraft)** | Бесконечный блочный мир, где объём рисуют стопки плоских слоёв, а не обычные кубы. | Прототип для браузера и Android |
+| **[ConsoleCraft](https://github.com/sigmatolik2602-stack/ConsoleCraft)** | Идея самостоятельного ремастера терминальной песочницы. | Заготовка |
